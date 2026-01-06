@@ -1,0 +1,16 @@
+{
+  "expenses": [
+    {
+      "title": "74",
+      "amount": 11,
+      "date": "06/01/2026",
+      "id": "dd09"
+    },
+    {
+      "id": "c4d3",
+      "title": "zxcv",
+      "amount": 741,
+      "date": "06/01/2026"
+    }
+  ]
+}
